@@ -1,0 +1,369 @@
+{
+ "quotes": {
+  "items": [
+   {
+    "change": "−5,1 a −5,3 %",
+    "dir": "down",
+    "key": "nasdaq",
+    "name": "Nasdaq",
+    "value": "22.618"
+   },
+   {
+    "change": "−3,7 %",
+    "dir": "down",
+    "key": "sp500",
+    "name": "S&P 500",
+    "value": ""
+   },
+   {
+    "change": "−1,9 %",
+    "dir": "down",
+    "key": "dow",
+    "name": "Dow Jones",
+    "value": "48.147"
+   },
+   {
+    "change": "−1,63 %",
+    "dir": "down",
+    "key": "ibex",
+    "name": "Ibex 35",
+    "value": "18.873"
+   },
+   {
+    "change": "semana ↓",
+    "dir": "down",
+    "key": "gold",
+    "name": "Oro (oz)",
+    "value": "≈ 3.540 $"
+   },
+   {
+    "change": "semana ↓",
+    "dir": "down",
+    "key": "btc",
+    "name": "Bitcoin",
+    "value": "57–62 k $"
+   },
+   {
+    "change": "máx. 19 m",
+    "dir": "up",
+    "key": "dxy",
+    "name": "Índice dólar",
+    "value": "103,7"
+   },
+   {
+    "change": "−9 pb",
+    "dir": "down",
+    "key": "us30y",
+    "name": "Bono EE. UU. 30a",
+    "value": "5,31 %"
+   }
+  ],
+  "updatedAt": "2026-11-21T13:47:50Z"
+ },
+ "rates": {
+  "items": [
+   {
+    "meter": 93.5,
+    "name": "Probabilidad de subida de la Fed (9 dic.)",
+    "note": "CME FedWatch. Se espera +25 pb; Waller plantea +50 pb. Tipos actuales: 3,75–4,00 %.",
+    "value": "92–95 %"
+   },
+   {
+    "name": "BCE · facilidad de depósito",
+    "note": "Sin cambios el 29 oct. La mayoría de economistas espera +25 pb el 17 dic.",
+    "value": "2,50 %"
+   },
+   {
+    "name": "BCE · operaciones principales",
+    "note": "Tono duro de Lagarde en la última rueda de prensa.",
+    "value": "2,65 %"
+   },
+   {
+    "name": "Euríbor 12 meses (octubre)",
+    "note": "Las hipotecas variables seguirán encareciéndose si el BCE sube.",
+    "value": "3,2–3,3 %"
+   }
+  ],
+  "updatedAt": "2026-11-21T18:00:00Z"
+ },
+ "agenda": {
+  "items": [
+   {
+    "date": "2026-11-23",
+    "importance": "normal",
+    "note": "Alemania, eurozona, Reino Unido y EE. UU. Primer termómetro de la actividad del mes.",
+    "region": "Global",
+    "title": "PMI adelantados de noviembre"
+   },
+   {
+    "date": "2026-11-24",
+    "importance": "normal",
+    "note": "Confianza de las empresas alemanas.",
+    "region": "Alemania",
+    "title": "Índice Ifo de clima empresarial"
+   },
+   {
+    "date": "2026-11-25",
+    "importance": "alta",
+    "note": "La inflación que vigila la Fed. Se espera la subyacente en el 3,2 % anual (antes 3,1 %).",
+    "region": "EE. UU.",
+    "time": "14:30",
+    "title": "PCE de octubre"
+   },
+   {
+    "date": "2026-11-25",
+    "importance": "alta",
+    "note": "La primera lectura fue +3,4 % anualizado.",
+    "region": "EE. UU.",
+    "time": "14:30",
+    "title": "PIB del 3T (segunda estimación)"
+   },
+   {
+    "date": "2026-11-25",
+    "importance": "normal",
+    "note": "Se adelantan un día por Acción de Gracias.",
+    "region": "EE. UU.",
+    "time": "14:30",
+    "title": "Peticiones semanales de desempleo"
+   },
+   {
+    "date": "2026-11-26",
+    "importance": "normal",
+    "note": "Sin sesión en las bolsas de EE. UU.",
+    "region": "EE. UU.",
+    "title": "Acción de Gracias: Wall Street cerrado"
+   },
+   {
+    "date": "2026-11-26",
+    "importance": "normal",
+    "note": "Pistas sobre la subida de diciembre.",
+    "region": "Eurozona",
+    "title": "Actas de la reunión del BCE"
+   },
+   {
+    "date": "2026-11-27",
+    "importance": "normal",
+    "note": "Sesión reducida, cierre a las 13:00 de Nueva York.",
+    "region": "EE. UU.",
+    "time": "19:00",
+    "title": "Black Friday: Wall Street cierra antes"
+   },
+   {
+    "date": "2026-12-09",
+    "importance": "alta",
+    "note": "El mercado descuenta +25 pb con un 92–95 %.",
+    "region": "EE. UU.",
+    "time": "20:00",
+    "title": "Decisión de tipos de la Fed"
+   },
+   {
+    "date": "2026-12-17",
+    "importance": "alta",
+    "note": "Posible subida hasta el 2,75 % y nuevas proyecciones.",
+    "region": "Eurozona",
+    "title": "Reunión del BCE"
+   }
+  ],
+  "updatedAt": "2026-11-21T14:20:00Z"
+ },
+ "history": {
+  "series": {
+   "brent": {
+    "name": "Brent",
+    "points": [],
+    "unit": "$"
+   },
+   "btc": {
+    "name": "Bitcoin",
+    "points": [],
+    "unit": "$"
+   },
+   "dow": {
+    "name": "Dow Jones",
+    "points": [
+     {
+      "t": "2026-11-10T21:00:00Z",
+      "v": 52231.89
+     },
+     {
+      "t": "2026-11-20T21:00:00Z",
+      "v": 48147
+     }
+    ],
+    "unit": ""
+   },
+   "eurusd": {
+    "name": "EUR/USD",
+    "points": [],
+    "unit": ""
+   },
+   "gold": {
+    "name": "Oro",
+    "points": [
+     {
+      "t": "2026-11-20T21:00:00Z",
+      "v": 3539
+     }
+    ],
+    "unit": "$"
+   },
+   "ibex": {
+    "name": "Ibex 35",
+    "points": [
+     {
+      "t": "2026-11-19T16:30:00Z",
+      "v": 19186.2
+     },
+     {
+      "t": "2026-11-20T16:30:00Z",
+      "v": 18873.1
+     }
+    ],
+    "unit": ""
+   },
+   "nasdaq": {
+    "name": "Nasdaq",
+    "points": [
+     {
+      "t": "2026-11-20T21:00:00Z",
+      "v": 22617.73
+     }
+    ],
+    "unit": ""
+   },
+   "us30y": {
+    "name": "Bono EE. UU. 30 años",
+    "points": [
+     {
+      "t": "2026-11-20T21:00:00Z",
+      "v": 5.31
+     }
+    ],
+    "unit": "%"
+   }
+  }
+ },
+ "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-11-21T08:00:00Z",
+   "sentiment": "bajista",
+   "source": "NordFX",
+   "summary": "Cotiza entre 57.000 y 62.000 $ según la fuente, con fuertes caídas semanales por la retirada de activos de riesgo.",
+   "title": "Bitcoin cae a mínimos de cinco meses",
+   "url": "https://nordfx.com/market-news/forex-cryptocurrency-forecast-november-23-27-2026",
+   "id": "n20261121-btc"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-11-20T22:00:00Z",
+   "sentiment": "bajista",
+   "source": "Fox Business",
+   "summary": "Nvidia marca su peor cierre en 18 meses y Anthropic retrocede con fuerza un día después de su récord en el estreno bursátil. El Dow pierde un 8 % en la semana, su peor registro desde marzo de 2020.",
+   "title": "Nvidia se hunde un 14 % y Anthropic cae tras su salida a bolsa",
+   "url": "https://foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory",
+   "id": "n20261120-nvidia-anthropic"
+  },
+  {
+   "category": "mercados",
+   "importance": "alerta",
+   "publishedAt": "2026-11-20T21:30:00Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "El Nasdaq se hunde un 5,3 % y borra lo ganado en 2026, arrastrado por el desplome de los valores de IA y una Fed más dura. El Dow cierra en 48.147 puntos.",
+   "title": "Wall Street entra en corrección: el S&P 500 y el Dow caen más de un 10 % desde máximos",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html",
+   "id": "n20261120-correccion"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-11-20T20:00:00Z",
+   "sentiment": "bajista",
+   "source": "Laz Research",
+   "summary": "La onza cotiza en torno a 3.540 $, con una caída semanal cercana al 9 %. Un dólar firme y las apuestas por una Fed más dura le restan atractivo.",
+   "title": "El oro marca mínimos de 14 meses",
+   "url": "https://lazresearch.substack.com/p/stocks-slide-again-bitcoin-nears",
+   "id": "n20261120-oro"
+  },
+  {
+   "category": "bancos",
+   "importance": "alta",
+   "publishedAt": "2026-11-20T19:00:00Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "Las actas muestran que «casi todos» los miembros ven apropiadas más subidas. Goldman espera +25 pb en diciembre y marzo; BofA, subidas en las tres próximas reuniones.",
+   "title": "La Fed se prepara para seguir subiendo tipos",
+   "url": "https://www.cnbc.com/2026/11/10/stock-market-today-live-updates.html",
+   "id": "n20261120-fed"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-11-20T16:45:00Z",
+   "sentiment": "bajista",
+   "source": "Mi Bolsillo",
+   "summary": "Cierra en 18.873,1 puntos (−1,63 %) y deja un −5,73 % semanal, presionado por la crisis de la IA y Oriente Medio.",
+   "title": "El Ibex pierde los 19.000 puntos tras cinco sesiones a la baja",
+   "url": "https://www.mibolsillo.com/noticias/ibex-35-hoy-20-de-noviembre-se-desploma-5.73-en-la-semana-y-pierde-los-19000-puntos-por-crisis-ia-20261120-0018.html",
+   "id": "n20261120-ibex"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-11-20T15:00:00Z",
+   "sentiment": "mixto",
+   "source": "Nexo",
+   "summary": "El índice dólar se mantiene en 103,7. El Brent se mueve en la zona de 84–92 $ según la fuente.",
+   "title": "El dólar, en máximos de 19 meses; el petróleo, sin dirección",
+   "url": "https://nexo.com/blog/markets-today-november-20",
+   "id": "n20261120-dolar"
+  },
+  {
+   "category": "bancos",
+   "importance": "alta",
+   "publishedAt": "2026-11-19T10:00:00Z",
+   "sentiment": "neutral",
+   "source": "Rankia",
+   "summary": "Mantuvo el depósito en el 2,50 % en octubre. La mayoría de economistas consultados por Reuters espera +25 pb, hasta el 2,75 %.",
+   "title": "El BCE apunta a una nueva subida el 17 de diciembre",
+   "url": "https://www.rankia.com/blog/bolsa-desde-cero/6281719-proxima-reunion-bce",
+   "id": "n20261029-bce"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-11-18T18:00:00Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "Subió tras sus resultados del 17 de noviembre y borró la subida al día siguiente. Pesa la dimisión de Jensen Huang como consejero delegado y las dudas sobre su sucesor.",
+   "title": "Nvidia bate previsiones pero la bolsa la castiga",
+   "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-erases-earnings-pop-as-investors-face-life-after-jensen-huang-173547783.html",
+   "id": "n20261118-nvidia"
+  },
+  {
+   "category": "bancos",
+   "importance": "alta",
+   "publishedAt": "2026-11-18T18:00:00Z",
+   "sentiment": "bajista",
+   "source": "investingLive",
+   "summary": "Barr, Williams y Logan también defienden más subidas. CME FedWatch situó la probabilidad de alza en diciembre cerca del 95 %.",
+   "title": "Waller plantea una subida de 50 pb para «sacudir» las expectativas de inflación",
+   "url": "https://investinglive.com/central-banks/four-fed-officials-push-for-more-hikes-as-waller-floats-50bp-to-break-3-inflation-mindset/",
+   "id": "n20261118-waller"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-11-16T14:00:00Z",
+   "sentiment": "alcista",
+   "source": "Investing.com",
+   "summary": "Goldman Sachs y Morgan Stanley apuntan a 8.700 puntos para el S&P 500; el consenso de Bloomberg está en 8.638.",
+   "title": "Wall Street no ve un mercado bajista en 2027",
+   "url": "https://www.investing.com/news/stock-market-news/no-bear-in-sight-major-wall-st-banks-set-2027-sp-500-targets-5041570",
+   "id": "n20261116-prev2027"
+  }
+ ]
+}
